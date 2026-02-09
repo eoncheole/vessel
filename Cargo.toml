@@ -1,0 +1,61 @@
+[package]
+name = "vessel"
+version = "0.1.0"
+edition = "2024"
+description = "A premium TUI file manager with Vim keybindings, syntax-highlighted previews, and 8 built-in color themes"
+license = "MIT"
+repository = "https://github.com/pstor/vessel"
+keywords = ["tui", "file-manager", "terminal", "vim", "ratatui"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+ratatui = "0.29"
+crossterm = { version = "0.28", features = ["event-stream"] }
+futures-lite = "2"
+tokio = { version = "1", features = ["full"] }
+syntect = "5"
+image = "0.25"
+ratatui-image = "4"
+ignore = "0.4"
+nucleo = "0.5"
+nucleo-matcher = "0.3"
+notify = "7"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+trash = "5"
+dirs = "6"
+chrono = { version = "0.4", features = ["serde"] }
+anyhow = "1"
+unicode-width = "0.2"
+open = "5"
+copypasta = "0.10"
+natord = "1.0"
+grep-searcher = "0.1"
+grep-regex = "0.1"
+glob = "0.3"
+serde_json = "1"
+zip = "2"
+tar = "0.4"
+flate2 = "1"
+pulldown-cmark = "0.12"
+git2 = { version = "0.19", default-features = false }
+libc = "0.2"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+insta = { version = "1", features = ["yaml"] }
+tempfile = "3"
+assert_fs = "1"
+unicode-width = "0.2"
+
+[[bench]]
+name = "sort"
+harness = false
+
+[[bench]]
+name = "directory"
+harness = false
+
+[[bench]]
+name = "search"
+harness = false

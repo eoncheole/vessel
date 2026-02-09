@@ -1,0 +1,35 @@
+# Build artifacts
+/target
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Cargo lock is committed for binaries (recommended by Cargo)
+# Cargo.lock
+
+# Benchmark output
+target/criterion/
+
+# Coverage output
+*.profraw
+*.profdata
+tarpaulin-report.html
+lcov.info
